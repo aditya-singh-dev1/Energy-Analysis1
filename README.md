@@ -4,8 +4,8 @@ Analysis of minute-level electricity usage from one household (Dec 2006 - Nov 20
 
 ## Data
 - Source: UCI Machine Learning Repository, "Individual Household Electric Power Consumption"
-- Size: [rows from df.shape] minute-level readings, resampled to 34,176 hourly values
-- Missing values: [1.25]% before cleaning, [1.21]% after interpolating gaps up to 60 minutes. Longer gaps were left empty.
+- Size: 2,075,259 minute-level readings, resampled to 34,176 hourly values
+- Missing values: 1.25% before cleaning, 1.21% after interpolation. At most 60 minutes were filled in each gap, so the rest of any longer gap was left empty.
 
 ## Method
 - Parsed date and time into a datetime index
